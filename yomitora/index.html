@@ -295,7 +295,7 @@ kbd{border-radius:3px;background:var(--soft);padding:1px 4px;font:inherit;font-s
       <div id="phrase-list" class="phrase-list"></div>
     </section>
     <p id="stress-note" class="page-note"><svg class="icon small"><use href="#ic-info"/></svg><span data-i18n="stressNote">カタカナの太字は、強めに読む音です。</span></p>
-    <footer class="creator-credit"><span data-i18n="creatorLabel">作成：</span><bdi lang="ja">しろたづさよ</bdi> · <a id="bug-report" data-i18n="reportBug" href="https://xs750270.xsrv.jp/sayo-bug-report/" target="_blank" rel="noopener noreferrer">バグ報告</a></footer>
+    <footer class="creator-credit"><span data-i18n="creatorLabel">作成：</span><bdi lang="ja">しろたづさよ</bdi> · <a id="bug-report" data-i18n="reportBug" href="https://xs750270.xsrv.jp/sayo-bug-report/" target="_blank" rel="noopener noreferrer">バグ報告</a><div class="legal-links"><a href="./privacy/" data-i18n="policyLink" hreflang="ja">プライバシーポリシー</a> · <a href="./terms/" data-i18n="termsLink" hreflang="ja">利用規約</a></div></footer>
   </main>
 
   <dialog id="language-dialog" aria-labelledby="palette-title">
@@ -307,6 +307,7 @@ kbd{border-radius:3px;background:var(--soft);padding:1px 4px;font:inherit;font-s
     <div class="profile-body">
       <p id="profile-name" class="profile-name">ゲスト</p>
       <p id="profile-login-help" class="fine-print" data-i18n="syncHelp">Googleログイン版で保存した話し方は、同じGoogleアカウントで別の端末でも使えます。</p>
+      <div class="fine-print"><a href="./privacy/" data-i18n="policyLink" hreflang="ja">プライバシーポリシー</a> · <a href="./terms/" data-i18n="termsLink" hreflang="ja">利用規約</a></div>
       <div class="profile-field"><label for="default-form" data-i18n="speakerForm">話し手の表現</label>
         <select id="default-form"><option value="female" data-i18n="female">女性形</option><option value="male" data-i18n="male">男性形</option></select>
       </div>
@@ -333,7 +334,7 @@ kbd{border-radius:3px;background:var(--soft);padding:1px 4px;font:inherit;font-s
       <p data-i18n="helpNotes">訳文の下に「定番フレーズの解説」が表示されたら、開いて意味や使う場面を確認できます。</p>
       <h3 data-i18n="helpSpeakerTitle">話し手の表現を選ぶ</h3><p data-i18n="helpSpeaker">画面右上の設定で「女性形」か「男性形」を選んで保存すると、訳文に反映されます。たとえば、ポルトガル語の「ありがとう」は女性形で Obrigada、男性形で Obrigado です。</p>
       <h3 data-i18n="helpPaidTitle">相手に合わせた言い換え</h3><p data-i18n="helpPaid">AI精査では「カジュアル」「親しい相手」「丁寧」から選べます。30日パスは税込300円の1回払いで30日間に30回。月額プランは税込300円で毎月30回です。通常の翻訳とカタカナの読み方は無料です。</p>
-      <p class="help-foot" data-i18n="privacy">定番フレーズや一部の自己紹介は端末内で翻訳できます。自由入力では、原文・単語・必要に応じて選んだ話し方を MyMemory または Google 翻訳に送ることがあります。アカウントに保存するのは話し方の既定値だけです。</p>
+      <p class="help-foot" data-i18n="privacy">定番フレーズや一部の自己紹介は端末内で翻訳できます。自由入力では、原文・単語・必要に応じて選んだ話し方を MyMemory または Google 翻訳に送ることがあります。</p>
     </div>
   </dialog>
   <span id="live" class="sr-only" role="status" aria-live="polite"></span>
@@ -387,6 +388,8 @@ function preferredPair(locales, savedInput, savedTarget) {
 
 const uiJapanese=(()=>{
 const uiJapanese = {
+  "policyLink": "プライバシーポリシー",
+  "termsLink": "利用規約",
   "reportBug": "バグ報告",
   "creatorLabel": "作成：",
   "uiLanguage": "表示言語",
@@ -448,7 +451,7 @@ const uiJapanese = {
   "helpNotes": "訳文の下に「定番フレーズの解説」が表示されたら、開いて意味や使う場面を確認できます。",
   "helpPaidTitle": "相手に合わせた言い換え",
   "helpPaid": "AI精査では「カジュアル」「親しい相手」「丁寧」から選べます。通常の翻訳と発音表示は無料です。",
-  "privacy": "定番フレーズや一部の自己紹介は端末内で翻訳できます。自由入力では、原文・単語・必要に応じて選んだ話し方を MyMemory または Google 翻訳に送ることがあります。アカウントに保存するのは話し方の設定だけです。",
+  "privacy": "定番フレーズや一部の自己紹介は端末内で翻訳できます。自由入力では、原文・単語・必要に応じて選んだ話し方を MyMemory または Google 翻訳に送ることがあります。",
   "noScript": "翻訳するには、ブラウザで JavaScript を有効にしてください。",
   "changeSource": "入力言語を変更、現在は{name}（{region}）",
   "changeTarget": "翻訳先を変更、現在は{name}（{region}）",
@@ -501,6 +504,8 @@ return uiJapanese;
 
 const uiEnglish=(()=>{
 const uiEnglish = {
+  "policyLink": "Privacy Policy",
+  "termsLink": "Terms of Use",
   "reportBug": "Report a bug",
   "creatorLabel": "Created by: ",
   "uiLanguage": "Page language",
@@ -562,7 +567,7 @@ const uiEnglish = {
   "helpNotes": "If “Phrase notes” appears below the translation, open it to see what the phrase means and when to use it.",
   "helpPaidTitle": "Rephrasing for your audience",
   "helpPaid": "AI review offers casual, familiar or polite wording. Standard translation and pronunciation guides are free.",
-  "privacy": "Common phrases and some introductions work on your device. For other text, the source, words and selected speaker form may be sent to MyMemory or Google Translate. Only the speaker preference is saved to your account.",
+  "privacy": "Common phrases and some introductions work on your device. For other text, the source, words and selected speaker form may be sent to MyMemory or Google Translate.",
   "noScript": "Enable JavaScript in your browser to translate.",
   "changeSource": "Change input language: {name} ({region})",
   "changeTarget": "Change target language: {name} ({region})",
@@ -616,6 +621,8 @@ return uiEnglish;
 const uiRomance=(()=>{
 const uiRomance = {
   "fr": {
+    "policyLink": "Politique de confidentialité",
+    "termsLink": "Conditions d’utilisation",
     "reportBug": "Signaler un bug",
     "creatorLabel": "Création : ",
     "uiLanguage": "Langue de la page",
@@ -677,7 +684,7 @@ const uiRomance = {
     "helpNotes": "Si « Notes sur l’expression » apparaît sous la traduction, ouvrez cette rubrique pour savoir ce que l’expression veut dire et quand l’employer.",
     "helpPaidTitle": "Adapter le ton à votre interlocuteur",
     "helpPaid": "La vérification par IA propose une formulation décontractée, familière ou polie. La traduction et l’aide à la prononciation sont gratuites.",
-    "privacy": "Les expressions courantes et certaines présentations peuvent être traduites sur votre appareil. Pour les autres textes, le texte source, des mots et la forme choisie peuvent être envoyés à MyMemory ou à Google Traduction. Seul votre choix de forme est enregistré dans votre compte.",
+    "privacy": "Les expressions courantes et certaines présentations peuvent être traduites sur votre appareil. Pour les autres textes, le texte source, des mots et la forme choisie peuvent être envoyés à MyMemory ou à Google Traduction.",
     "noScript": "Activez JavaScript dans votre navigateur pour traduire.",
     "changeSource": "Changer la langue de départ : {name} ({region})",
     "changeTarget": "Changer la langue d’arrivée : {name} ({region})",
@@ -725,6 +732,8 @@ const uiRomance = {
     "loginFailed": "Impossible de se connecter avec Google. Veuillez réessayer."
   },
   "es": {
+    "policyLink": "Política de privacidad",
+    "termsLink": "Condiciones de uso",
     "reportBug": "Informar de un error",
     "creatorLabel": "Creado por: ",
     "uiLanguage": "Idioma de la página",
@@ -786,7 +795,7 @@ const uiRomance = {
     "helpNotes": "Si aparece «Notas sobre la expresión» debajo de la traducción, abre esa sección para ver qué significa la expresión y cuándo se usa.",
     "helpPaidTitle": "Adaptar el tono a tu interlocutor",
     "helpPaid": "La revisión con IA ofrece alternativas en tono informal, cercano o cortés. La traducción y las guías de pronunciación son gratuitas.",
-    "privacy": "Las expresiones frecuentes y algunas presentaciones se traducen en tu dispositivo. Para otros textos, el original, las palabras y la forma elegida pueden enviarse a MyMemory o a Google Traductor. En tu cuenta solo se guarda la preferencia de quien habla.",
+    "privacy": "Las expresiones frecuentes y algunas presentaciones se traducen en tu dispositivo. Para otros textos, el original, las palabras y la forma elegida pueden enviarse a MyMemory o a Google Traductor.",
     "noScript": "Activa JavaScript en tu navegador para traducir.",
     "changeSource": "Cambiar el idioma de origen: {name} ({region})",
     "changeTarget": "Cambiar el idioma de destino: {name} ({region})",
@@ -834,6 +843,8 @@ const uiRomance = {
     "loginFailed": "No se pudo iniciar sesión con Google. Vuelve a intentarlo."
   },
   "it": {
+    "policyLink": "Informativa sulla privacy",
+    "termsLink": "Condizioni d’uso",
     "reportBug": "Segnala un problema",
     "creatorLabel": "A cura di: ",
     "uiLanguage": "Lingua della pagina",
@@ -895,7 +906,7 @@ const uiRomance = {
     "helpNotes": "Se sotto la traduzione compare «Note sull’espressione», apri la sezione per scoprire cosa significa l’espressione e quando usarla.",
     "helpPaidTitle": "Adatta il tono a chi ti ascolta",
     "helpPaid": "La revisione con IA propone formulazioni informali, confidenziali o cortesi. La traduzione e la guida alla pronuncia sono gratuite.",
-    "privacy": "Le espressioni comuni e alcune presentazioni si traducono sul dispositivo. Per gli altri testi, l’originale, le singole parole e la forma scelta possono essere inviati a MyMemory o a Google Traduttore. Sul tuo account viene salvata solo la preferenza relativa a chi parla.",
+    "privacy": "Le espressioni comuni e alcune presentazioni si traducono sul dispositivo. Per gli altri testi, l’originale, le singole parole e la forma scelta possono essere inviati a MyMemory o a Google Traduttore.",
     "noScript": "Attiva JavaScript nel browser per tradurre.",
     "changeSource": "Cambia lingua di partenza: {name} ({region})",
     "changeTarget": "Cambia lingua di arrivo: {name} ({region})",
@@ -943,6 +954,8 @@ const uiRomance = {
     "loginFailed": "Impossibile accedere con Google. Riprova."
   },
   "pt": {
+    "policyLink": "Política de privacidade",
+    "termsLink": "Termos de uso",
     "reportBug": "Relatar um erro",
     "creatorLabel": "Criado por: ",
     "uiLanguage": "Idioma da página",
@@ -1004,7 +1017,7 @@ const uiRomance = {
     "helpNotes": "Se aparecer “Notas sobre a expressão” abaixo da tradução, abra essa seção para ver o que a expressão significa e quando usá-la.",
     "helpPaidTitle": "Adaptar o tom a quem vai ouvir",
     "helpPaid": "A revisão com IA sugere formas casuais, próximas ou polidas de dizer a mesma coisa. A tradução e o guia de pronúncia são gratuitos.",
-    "privacy": "As expressões comuns e algumas apresentações podem ser traduzidas no dispositivo. Para outros textos, o original, as palavras e a forma de quem fala podem ser enviados ao MyMemory ou ao Google Tradutor. Somente a preferência de quem fala fica salva na conta.",
+    "privacy": "As expressões comuns e algumas apresentações podem ser traduzidas no dispositivo. Para outros textos, o original, as palavras e a forma de quem fala podem ser enviados ao MyMemory ou ao Google Tradutor.",
     "noScript": "Ative o JavaScript no navegador para traduzir.",
     "changeSource": "Alterar idioma de origem: {name} ({region})",
     "changeTarget": "Alterar idioma de destino: {name} ({region})",
@@ -1059,6 +1072,8 @@ return uiRomance;
 const uiCjk=(()=>{
 const uiCjk = {
   "ko": {
+    "policyLink": "개인정보 처리방침",
+    "termsLink": "이용약관",
     "reportBug": "오류 신고",
     "creatorLabel": "제작: ",
     "uiLanguage": "화면 언어",
@@ -1120,7 +1135,7 @@ const uiCjk = {
     "helpNotes": "번역문 아래에 ‘표현 해설’이 보이면 눌러 보세요. 표현의 뜻과 어떤 상황에서 쓰는지 확인할 수 있어요.",
     "helpPaidTitle": "상대에 맞는 표현 제안",
     "helpPaid": "AI 검토에서는 일상적인 말투, 친근한 말투, 공손한 말투를 선택할 수 있습니다. 기본 번역과 발음 표시는 무료예요.",
-    "privacy": "자주 쓰는 표현과 일부 자기소개는 기기에서 번역해요. 그 밖의 문장은 원문, 단어, 선택한 화자 표현이 MyMemory 또는 Google 번역으로 전송될 수 있어요. 계정에는 화자 설정만 저장됩니다.",
+    "privacy": "자주 쓰는 표현과 일부 자기소개는 기기에서 번역해요. 그 밖의 문장은 원문, 단어, 선택한 화자 표현이 MyMemory 또는 Google 번역으로 전송될 수 있어요.",
     "noScript": "번역하려면 브라우저에서 JavaScript를 켜 주세요.",
     "changeSource": "입력 언어 변경: {name} ({region})",
     "changeTarget": "번역할 언어 변경: {name} ({region})",
@@ -1168,6 +1183,8 @@ const uiCjk = {
     "loginFailed": "Google에 로그인하지 못했어요. 다시 시도해 주세요."
   },
   "zh-CN": {
+    "policyLink": "隐私政策",
+    "termsLink": "使用条款",
     "reportBug": "报告问题",
     "creatorLabel": "制作：",
     "uiLanguage": "界面语言",
@@ -1229,7 +1246,7 @@ const uiCjk = {
     "helpNotes": "如果译文下方出现“常用语说明”，点开即可了解这句话的意思和使用场合。",
     "helpPaidTitle": "根据说话对象调整措辞",
     "helpPaid": "AI 审校提供日常、亲近或礼貌的说法。普通翻译和发音提示免费。",
-    "privacy": "常用语和部分自我介绍可在设备上翻译。翻译其他内容时，原文、单词及所选的说话人用词形式可能会发送给 MyMemory 或 Google 翻译。账号中只保存说话人的用词偏好。",
+    "privacy": "常用语和部分自我介绍可在设备上翻译。翻译其他内容时，原文、单词及所选的说话人用词形式可能会发送给 MyMemory 或 Google 翻译。",
     "noScript": "请在浏览器中启用 JavaScript 以使用翻译功能。",
     "changeSource": "更改输入语言：{name}（{region}）",
     "changeTarget": "更改目标语言：{name}（{region}）",
@@ -1277,6 +1294,8 @@ const uiCjk = {
     "loginFailed": "无法登录 Google，请重试。"
   },
   "zh-TW": {
+    "policyLink": "隱私權政策",
+    "termsLink": "使用條款",
     "reportBug": "回報問題",
     "creatorLabel": "製作：",
     "uiLanguage": "介面語言",
@@ -1338,7 +1357,7 @@ const uiCjk = {
     "helpNotes": "如果譯文下方出現「常用語解說」，點開就能了解這句話的意思和使用時機。",
     "helpPaidTitle": "依說話對象調整措辭",
     "helpPaid": "AI 審校提供日常、親近或禮貌的說法。一般翻譯和發音提示免費。",
-    "privacy": "常用語和部分自我介紹可在裝置上翻譯。翻譯其他內容時，原文、單字及選擇的說話者用詞形式可能會傳送至 MyMemory 或 Google 翻譯。帳號只會儲存說話者的用詞偏好。",
+    "privacy": "常用語和部分自我介紹可在裝置上翻譯。翻譯其他內容時，原文、單字及選擇的說話者用詞形式可能會傳送至 MyMemory 或 Google 翻譯。",
     "noScript": "請在瀏覽器中啟用 JavaScript 以使用翻譯功能。",
     "changeSource": "變更輸入語言：{name}（{region}）",
     "changeTarget": "變更目標語言：{name}（{region}）",
@@ -1386,6 +1405,8 @@ const uiCjk = {
     "loginFailed": "無法登入 Google，請再試一次。"
   },
   "yue": {
+    "policyLink": "私隱政策",
+    "termsLink": "使用條款",
     "reportBug": "回報問題",
     "creatorLabel": "製作：",
     "uiLanguage": "介面語言",
@@ -1447,7 +1468,7 @@ const uiCjk = {
     "helpNotes": "如果譯文下面見到「常用語解說」，撳開就可以睇到句說話係咩意思、幾時啱用。",
     "helpPaidTitle": "因應對方調整講法",
     "helpPaid": "AI 審校會提供日常、親切或者有禮貌嘅講法。一般翻譯同發音提示都係免費。",
-    "privacy": "常用語同部分自我介紹可以直接喺裝置翻譯。翻譯其他內容時，原文、詞語同你揀嘅講者用詞形式可能會傳送到 MyMemory 或 Google 翻譯。帳戶只會儲存講者嘅用詞偏好。",
+    "privacy": "常用語同部分自我介紹可以直接喺裝置翻譯。翻譯其他內容時，原文、詞語同你揀嘅講者用詞形式可能會傳送到 MyMemory 或 Google 翻譯。",
     "noScript": "請喺瀏覽器啟用 JavaScript，先可以使用翻譯功能。",
     "changeSource": "更改輸入語言：{name}（{region}）",
     "changeTarget": "更改目標語言：{name}（{region}）",
@@ -1502,6 +1523,8 @@ return uiCjk;
 const uiSea=(()=>{
 const uiSea = {
   "th": {
+    "policyLink": "นโยบายความเป็นส่วนตัว",
+    "termsLink": "ข้อกำหนดการใช้งาน",
     "reportBug": "แจ้งปัญหา",
     "creatorLabel": "จัดทำโดย ",
     "uiLanguage": "ภาษาของหน้าเว็บ",
@@ -1563,7 +1586,7 @@ const uiSea = {
     "helpNotes": "หากเห็น “คำอธิบายวลี” ใต้คำแปล ให้แตะเพื่อดูว่าวลีนั้นหมายถึงอะไรและใช้ในสถานการณ์ไหน",
     "helpPaidTitle": "ปรับสำนวนให้เหมาะกับผู้ฟัง",
     "helpPaid": "การตรวจคำแปลด้วย AI ให้เลือกสำนวนแบบกันเอง แบบสนิทสนม หรือแบบสุภาพ ส่วนการแปลทั่วไปและคำอ่านใช้ได้ฟรี",
-    "privacy": "วลีที่ใช้บ่อยและคำแนะนำตัวบางส่วนแปลได้บนอุปกรณ์ สำหรับข้อความอื่น ระบบอาจส่งต้นฉบับ คำ หรือรูปคำของผู้พูดที่เลือกไปยัง MyMemory หรือ Google แปลภาษา บัญชีของคุณบันทึกเฉพาะการตั้งค่าผู้พูดเท่านั้น",
+    "privacy": "วลีที่ใช้บ่อยและคำแนะนำตัวบางส่วนแปลได้บนอุปกรณ์ สำหรับข้อความอื่น ระบบอาจส่งต้นฉบับ คำ หรือรูปคำของผู้พูดที่เลือกไปยัง MyMemory หรือ Google แปลภาษา",
     "noScript": "โปรดเปิด JavaScript ในเบราว์เซอร์เพื่อแปลภาษา",
     "changeSource": "เปลี่ยนภาษาต้นทาง ปัจจุบันคือ {name} ({region})",
     "changeTarget": "เปลี่ยนภาษาปลายทาง ปัจจุบันคือ {name} ({region})",
@@ -1611,6 +1634,8 @@ const uiSea = {
     "loginFailed": "เข้าสู่ระบบ Google ไม่สำเร็จ กรุณาลองอีกครั้ง"
   },
   "vi": {
+    "policyLink": "Chính sách quyền riêng tư",
+    "termsLink": "Điều khoản sử dụng",
     "reportBug": "Báo lỗi",
     "creatorLabel": "Người thực hiện: ",
     "uiLanguage": "Ngôn ngữ giao diện",
@@ -1672,7 +1697,7 @@ const uiSea = {
     "helpNotes": "Nếu thấy mục “Chú thích cụm từ” bên dưới bản dịch, hãy mở mục đó để xem cụm từ có nghĩa gì và dùng trong tình huống nào.",
     "helpPaidTitle": "Điều chỉnh cách nói theo người nghe",
     "helpPaid": "Tính năng kiểm tra bằng AI gợi ý cách nói thoải mái, thân mật hoặc lịch sự. Dịch thông thường và hướng dẫn phát âm đều miễn phí.",
-    "privacy": "Các cụm từ thông dụng và một số câu tự giới thiệu được dịch ngay trên thiết bị. Với văn bản khác, nội dung gốc, các từ và dạng từ theo người nói đã chọn có thể được gửi đến MyMemory hoặc Google Dịch. Tài khoản của bạn chỉ lưu tùy chọn về người nói.",
+    "privacy": "Các cụm từ thông dụng và một số câu tự giới thiệu được dịch ngay trên thiết bị. Với văn bản khác, nội dung gốc, các từ và dạng từ theo người nói đã chọn có thể được gửi đến MyMemory hoặc Google Dịch.",
     "noScript": "Hãy bật JavaScript trong trình duyệt để dịch.",
     "changeSource": "Đổi ngôn ngữ nguồn, hiện là {name} ({region})",
     "changeTarget": "Đổi ngôn ngữ đích, hiện là {name} ({region})",
@@ -1720,6 +1745,8 @@ const uiSea = {
     "loginFailed": "Không đăng nhập được vào Google. Vui lòng thử lại."
   },
   "tl": {
+    "policyLink": "Patakaran sa privacy",
+    "termsLink": "Mga tuntunin ng paggamit",
     "reportBug": "Mag-ulat ng problema",
     "creatorLabel": "Ginawa ni ",
     "uiLanguage": "Wika ng pahina",
@@ -1781,7 +1808,7 @@ const uiSea = {
     "helpNotes": "Kung may “Paliwanag sa parirala” sa ilalim ng salin, buksan ito para malaman ang kahulugan ng parirala at kung kailan ito ginagamit.",
     "helpPaidTitle": "Pag-aangkop ng pananalita sa kausap",
     "helpPaid": "Sa pagsusuri gamit ang AI, puwede kang pumili ng kaswal na pananalita, pananalita para sa malapit na kaibigan, o magalang na pananalita. Libre ang karaniwang pagsasalin at gabay sa pagbigkas.",
-    "privacy": "Sa device mismo isinasalin ang mga karaniwang parirala at ilang pagpapakilala. Para sa iba pang teksto, maaaring ipadala sa MyMemory o Google Translate ang orihinal, mga salita at napiling anyo para sa nagsasalita. Ang setting lang ng nagsasalita ang sine-save sa account mo.",
+    "privacy": "Sa device mismo isinasalin ang mga karaniwang parirala at ilang pagpapakilala. Para sa iba pang teksto, maaaring ipadala sa MyMemory o Google Translate ang orihinal, mga salita at napiling anyo para sa nagsasalita.",
     "noScript": "I-on ang JavaScript sa browser para makapagsalin.",
     "changeSource": "Baguhin ang wikang pinagmulan, kasalukuyang {name} ({region})",
     "changeTarget": "Baguhin ang wikang pagsasalinan, kasalukuyang {name} ({region})",
@@ -1836,6 +1863,8 @@ return uiSea;
 const uiEurope=(()=>{
 const uiEurope = {
   "de": {
+    "policyLink": "Datenschutzerklärung",
+    "termsLink": "Nutzungsbedingungen",
     "reportBug": "Fehler melden",
     "creatorLabel": "Erstellt von: ",
     "uiLanguage": "Sprache der Seite",
@@ -1897,7 +1926,7 @@ const uiEurope = {
     "helpNotes": "Wenn unter der Übersetzung „Erläuterungen zur Wendung“ steht, kannst du den Abschnitt öffnen. Dort erfährst du, was die Wendung bedeutet und wann sie passt.",
     "helpPaidTitle": "Formulierung an das Gegenüber anpassen",
     "helpPaid": "Die KI-Prüfung schlägt lockere, vertraute oder höfliche Formulierungen vor. Die normale Übersetzung und Aussprachehilfen bleiben kostenlos.",
-    "privacy": "Häufige Wendungen und einige Sätze zur Vorstellung werden auf deinem Gerät übersetzt. Bei anderen Texten können der Ausgangstext, einzelne Wörter und die gewählte Sprecherform an MyMemory oder Google Übersetzer gesendet werden. In deinem Konto wird nur die bevorzugte Sprecherform gespeichert.",
+    "privacy": "Häufige Wendungen und einige Sätze zur Vorstellung werden auf deinem Gerät übersetzt. Bei anderen Texten können der Ausgangstext, einzelne Wörter und die gewählte Sprecherform an MyMemory oder Google Übersetzer gesendet werden.",
     "noScript": "Aktiviere JavaScript im Browser, um zu übersetzen.",
     "changeSource": "Ausgangssprache ändern: {name} ({region})",
     "changeTarget": "Zielsprache ändern: {name} ({region})",
@@ -1945,6 +1974,8 @@ const uiEurope = {
     "loginFailed": "Die Anmeldung bei Google ist fehlgeschlagen. Bitte versuche es erneut."
   },
   "ru": {
+    "policyLink": "Политика конфиденциальности",
+    "termsLink": "Условия использования",
     "reportBug": "Сообщить об ошибке",
     "creatorLabel": "Автор: ",
     "uiLanguage": "Язык страницы",
@@ -2006,7 +2037,7 @@ const uiEurope = {
     "helpNotes": "Если под переводом есть раздел «Пояснения к фразе», откройте его, чтобы узнать, что означает фраза и когда её уместно употреблять.",
     "helpPaidTitle": "Формулировки для разных собеседников",
     "helpPaid": "При проверке ИИ предлагает непринуждённую, дружескую или вежливую формулировку. Обычный перевод и подсказки по произношению бесплатны.",
-    "privacy": "Частые фразы и некоторые фразы для знакомства переводятся на устройстве. При переводе других текстов оригинал, отдельные слова и выбранная форма речи могут передаваться в MyMemory или Google Переводчик. В аккаунте сохраняется только настройка формы речи.",
+    "privacy": "Частые фразы и некоторые фразы для знакомства переводятся на устройстве. При переводе других текстов оригинал, отдельные слова и выбранная форма речи могут передаваться в MyMemory или Google Переводчик.",
     "noScript": "Для перевода включите JavaScript в браузере.",
     "changeSource": "Изменить язык оригинала: {name} ({region})",
     "changeTarget": "Изменить язык перевода: {name} ({region})",
